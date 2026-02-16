@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <link rel="stylesheet" href="style.css">
+    <title>A Little Birthday Surprise 🎉</title>
+    <link rel="shortcut icon" href="https://img.lazcdn.com/g/p/e0545f4f2a0fef2c521b1f86b587c1d1.jpg_720x720q80.jpg" type="image/x-icon">
+</head>
+<body>
+
+    <!-- 
+        GAME STATE CONTROLLERS 
+        These radio buttons hold the global state of the "Game".
+    -->
+    <input type="radio" name="game-state" id="state-start" class="game-state" checked>
+    <input type="radio" name="game-state" id="state-play" class="game-state">
+    <input type="radio" name="game-state" id="state-cards" class="game-state">
+    <input type="radio" name="game-state" id="state-end" class="game-state">
+
+    <div class="game-container">
+
+        <!-- ==========================
+             SCREEN 1: START MENU
+        =========================== -->
+        <div class="screen screen-start">
+            <div class="floating-icons">
+                <span>🎈</span>
+                <span>🎂</span>
+                <span>🎁</span>
+                <span>🎉</span>
+            </div>
+            <h1>A Little Surprise</h1>
+            <p>hyy! i have a little surprise for you<br>It's a mini adventure.</p>
+            <label for="state-play" class="btn">Start Game 🎮</label>
+        </div>
+
+        <!-- ==========================
+             SCREEN 2: INTERACTION
+        =========================== -->
+        <div class="screen screen-play">
+            <h2>Pop & Reveal!</h2>
+            <p>Pop the balloons and find the key to continue.</p>
+            
+            <div class="game-area">
+                <!-- Balloon 1 -->
+                <div>
+                    <input type="checkbox" id="b1" class="interact-check">
+                    <label for="b1" class="balloon-wrap">
+                        <span class="balloon">🎈</span>
+                        <span class="pop-msg">POP!</span>
+                    </label>
+                </div>
+                
+                <!-- Balloon 2 -->
+                <div>
+                    <input type="checkbox" id="b2" class="interact-check">
+                    <label for="b2" class="balloon-wrap">
+                        <span class="balloon">🎈</span>
+                        <span class="pop-msg">POP!</span>
+                    </label>
+                </div>
+
+                 <!-- Balloon 3 -->
+                 <div>
+                    <input type="checkbox" id="b3" class="interact-check">
+                    <label for="b3" class="balloon-wrap">
+                        <span class="balloon">🎈</span>
+                        <span class="pop-msg">POP!</span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- The Special Gift -->
+            <div class="gift-container">
+                <input type="checkbox" id="gift-toggle" class="interact-check">
+                <label for="gift-toggle" class="gift-box-label">🎁</label>
+                
+                <!-- Navigation to next screen hidden inside gift -->
+                <div class="next-level-btn">
+                    <p>You found it!</p>
+                    <label for="state-cards" class="btn">Next Level ➡️</label>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==========================
+             SCREEN 3: FLIP CARDS
+        =========================== -->
+        <div class="screen screen-cards">
+            <h2>Memory Lane</h2>
+            <p>Tap the cards to flip them!</p>
+
+            <div class="cards-grid">
+                <!-- Card 1 -->
+                <label class="card-container">
+                    <input type="checkbox" class="card-toggle">
+                    <div class="card-inner">
+                        <div class="card-front">🎂</div>
+                        <div class="card-back">Wishing you the best year ahead!</div>
+                    </div>
+                </label>
+
+                <!-- Card 2 -->
+                <label class="card-container">
+                    <input type="checkbox" class="card-toggle">
+                    <div class="card-inner">
+                        <div class="card-front">🌟</div>
+                        <div class="card-back">Stay awesome & keep shining.</div>
+                    </div>
+                </label>
+
+                <!-- Card 3 -->
+                <label class="card-container">
+                    <input type="checkbox" class="card-toggle">
+                    <div class="card-inner">
+                        <div class="card-front">🚀</div>
+                        <div class="card-back">To new heights & success!</div>
+                    </div>
+                </label>
+
+                <!-- Card 4 -->
+                <label class="card-container">
+                    <input type="checkbox" class="card-toggle">
+                    <div class="card-inner">
+                        <div class="card-front">🎉</div>
+                        <div class="card-back">Have a fantastic celebration!</div>
+                    </div>
+                </label>
+            </div>
+
+            <label for="state-end" class="btn">Final Surprise ✨</label>
+        </div>
+
+        <!-- ==========================
+             SCREEN 4: ENDING
+        =========================== -->
+        <div class="screen screen-end">
+            <!-- Pure CSS Confetti -->
+            <div class="confetti-container">
+                <div class="confetti"></div><div class="confetti"></div><div class="confetti"></div>
+                <div class="confetti"></div><div class="confetti"></div><div class="confetti"></div>
+                <div class="confetti"></div><div class="confetti"></div><div class="confetti"></div>
+            </div>
+
+            <div class="message-card">
+                <h1>Surprize for youu!! 🎂</h1>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Dicta sapiente officiis at quibusdam eos est autem magni accusamus veniam tempora. Deserunt explicabo doloribus, accusamus temporibus alias adipisci eveniet optio ex!
+                    ...🙌🙌✨
+                </p>
+                <p style="font-size: 0.9rem; margin-top: 20px; color: #78909c;">
+                    you're the best!! 
+                    😁
+                </p>
+            </div>
+            
+            <div style="margin-top: 30px;">
+                <label for="state-start" class="btn" style="background: #546e7a; font-size: 0.9rem;">Play Again ↺</label>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
